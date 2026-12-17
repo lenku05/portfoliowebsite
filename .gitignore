@@ -1,0 +1,14 @@
+# System and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local tooling
+node_modules/
+.netlify/
+.env
+*.log
+
+# Never commit the private CV: only the public PDF in /public belongs here
+*.docx

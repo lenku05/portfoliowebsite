@@ -97,6 +97,26 @@ dt{font:600 1.125rem/1.4 var(--sans)}
 dd + dt{margin-top:1.75rem}
 dd{margin-top:.25rem}
 
+/* Events showcase ---------------------------------------------------- */
+h4{font:600 1.25rem/1.25 var(--sans);letter-spacing:-.005em;margin:0;text-wrap:balance}
+.showcase-intro{display:grid;gap:1rem;max-width:62ch}
+.showcase-intro h3{font-size:clamp(1.5rem,1.2rem + 1.2vw,2rem);letter-spacing:-.015em}
+.showcase-intro p:last-child{margin-top:.75rem}
+.button-solid{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.button-solid:hover{background:var(--teal);border-color:var(--teal);color:var(--paper);text-decoration:none}
+.events{display:grid;gap:3rem 1.75rem;margin-top:clamp(2.5rem,5vw,3.5rem)}
+.event{display:flex;flex-direction:column;gap:.5rem;position:relative}
+.event-poster{display:block;border-radius:4px;overflow:hidden;background:var(--paper-deep);box-shadow:0 1px 2px rgb(19 33 60/.08),0 12px 28px -12px rgb(19 33 60/.28);margin-bottom:.75rem;transition:transform .35s cubic-bezier(.3,0,.1,1),box-shadow .35s}
+.event-poster img{display:block;width:100%;height:auto;aspect-ratio:4/5}
+.event-poster:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgb(19 33 60/.08),0 20px 36px -14px rgb(19 33 60/.38)}
+.badge{position:absolute;top:.75rem;left:.75rem;font:600 .8125rem/1 var(--sans);letter-spacing:.04em;text-transform:uppercase;background:var(--teal-light);color:var(--ink);padding:.5rem .625rem;border-radius:3px;pointer-events:none}
+.event-meta{font:500 .9375rem/1.4 var(--sans);color:var(--muted)}
+.event h4 + p{font-size:1.0625rem;line-height:1.55}
+.sub{margin:clamp(4rem,9vw,6rem) 0 1.5rem;font:600 .9375rem/1.4 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.more{margin-top:1.125rem;font:500 1.0625rem/1.5 var(--sans)}
+@media (min-width:36em){.events{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:64em){.events{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
 /* Skills ------------------------------------------------------------- */
 .skills{display:grid;gap:2.5rem var(--gap)}
 .skills ul{margin-top:1rem;display:grid;gap:.5rem}
@@ -123,6 +143,7 @@ dd{margin-top:.25rem}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .anim.seen .bar-after{transition:none}
+  .event-poster,.event-poster:hover{transition:none;transform:none}
 }
 @media print{
   .nav,.actions,.skip{display:none}

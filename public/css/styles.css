@@ -63,7 +63,7 @@ h1{font-size:clamp(3.25rem,18.8vw,14.25rem);word-spacing:.05em;font-weight:700;f
 .hero .button-main:hover{background:var(--paper);border-color:var(--paper)}
 .button-line:hover{text-decoration:underline}
 
-/* Impact: both bars are drawn to the same scale (47 minutes = 100%) -- */
+/* Impact: both bars are drawn to the same scale (30% = 100%) -- */
 .num{font-variant-numeric:lining-nums}
 .num-key{color:var(--teal)}
 .lead-result{display:grid;gap:1.25rem var(--gap)}
@@ -72,9 +72,9 @@ h1{font-size:clamp(3.25rem,18.8vw,14.25rem);word-spacing:.05em;font-weight:700;f
 .scale{display:grid;gap:.5rem;margin-top:.75rem;font:500 1rem/1.25 var(--sans)}
 .bar{height:3rem;display:flex;align-items:center;padding-left:1rem;white-space:nowrap}
 .bar-before{width:100%;border:1.5px solid var(--ink)}
-.bar-after{width:68.085%;background:var(--teal);color:var(--paper)}
+.bar-after{width:26.667%;min-width:max-content;padding-right:.75rem;background:var(--teal);color:var(--paper)}
 .anim .bar-after{width:100%}
-.anim.seen .bar-after{width:68.085%;transition:width .9s cubic-bezier(.3,0,.1,1) .15s}
+.anim.seen .bar-after{width:26.667%;transition:width .9s cubic-bezier(.3,0,.1,1) .15s}
 .results{display:grid;gap:2.25rem var(--gap);margin-top:clamp(3rem,6vw,4.5rem)}
 .results strong{display:block;font:600 clamp(2rem,1.6rem + 1.4vw,2.75rem)/1.15 var(--sans);letter-spacing:-.02em;margin-bottom:.5rem}
 .results li{max-width:34ch}

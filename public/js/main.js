@@ -1,4 +1,4 @@
-// One small motion: the "after" bar shortens from 47 to 32 minutes when it
+// One small motion: the "after" bar shortens from 30% to 8% when it
 // first comes into view. Without JavaScript, or with reduced motion on, the
 // page simply shows the finished bars.
 (function () {

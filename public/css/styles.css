@@ -57,6 +57,8 @@ h1{font-size:clamp(3.25rem,18.8vw,14.25rem);word-spacing:.05em;font-weight:700;f
 .portrait img{display:block;width:100%;height:auto;border-radius:3px}
 .role{font:600 clamp(1.375rem,1.1rem + 1vw,1.75rem)/1.25 var(--sans);color:var(--teal-light)}
 .value{font-size:clamp(1.375rem,1.1rem + 1.2vw,1.875rem);line-height:1.4;max-width:34ch;text-wrap:pretty}
+.value-more{margin-top:1rem;font-size:1.1875rem;line-height:1.6;max-width:48ch;opacity:.85}
+.role .sep{color:var(--paper);opacity:.5;font-weight:400}
 .actions{display:flex;flex-wrap:wrap;gap:.875rem;margin-top:2rem}
 .button{display:inline-block;font:600 1.0625rem/1.25 var(--sans);padding:.9375rem 1.5rem;border:1px solid;border-radius:3px;text-decoration:none}
 .hero .button-main{background:var(--teal-light);border-color:var(--teal-light);color:var(--ink)}

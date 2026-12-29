@@ -81,7 +81,7 @@ main:focus{outline:none}
 
 /* Impact ------------------------------------------------------------ */
 .impact{margin-top:-3.5rem;position:relative}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(20rem,100%),1fr));gap:1rem}
 .stat{background:var(--white);border-radius:1.25rem;padding:1.75rem;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.75rem}
 .stat .stat-num{font:700 2.125rem/1 var(--sans);letter-spacing:-.02em;color:var(--ink)}
 .stat-num em{font-style:normal;color:var(--teal)}
